@@ -108,17 +108,45 @@ cd ../backend
 npm install
 ```
 
-### 3. Configure Environment Variables
+### 3. 🔐 Configure Environment Variables
 
-Create `.env` files in the frontend and backend directories.
+To run PulseChat locally, configure the following environment variables.
 
-Configure the required variables according to your implementation, including:
+### Backend Configuration
 
-- MongoDB connection URI
-- JWT secret
-- Cloudinary credentials
-- Backend API URL
-- Frontend API configuration
+Create a `.env` file inside the `backend` directory:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+
+CLOUD_NAME=your_cloudinary_cloud_name
+CLOUD_API_KEY=your_cloudinary_api_key
+CLOUD_API_SECRET=your_cloudinary_api_secret
+
+CLIENT_URL=http://localhost:5173
+
+EMAIL=your_email_address
+EMAIL_PASS=your_email_app_password
+```
+
+### Frontend Configuration
+
+Create a `.env` file inside the `frontend` directory:
+
+```env
+VITE_API_URL=http://localhost:5000
+VITE_SOCKET_URL=http://localhost:5000
+```
+
+**Note:**
+- Replace placeholder values with your actual configuration.
+- Use your MongoDB connection string and Cloudinary credentials.
+- Configure `EMAIL_PASS` using your email provider's app password.
+- Update `CLIENT_URL` according to your frontend URL.
+- Update `VITE_API_URL` and `VITE_SOCKET_URL` according to your backend deployment URL.
+- Never commit `.env` files or expose sensitive credentials publicly.
 
 Never expose secret credentials in your repository.
 
