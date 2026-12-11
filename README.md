@@ -60,25 +60,37 @@ PulseChat follows a client-server architecture.
       Database     Real-Time Events
 ```
 
-## 📂 Project Structure
+## 📂 ## 📂 Project Structure
 
 ```text
 PulseChat/
 │
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   └── package.json
-│
 ├── backend/
-│   ├── src/
-│   ├── models/
-│   ├── routes/
-│   ├── controllers/
-│   └── package.json
+│   ├── config/              # Database and service configurations
+│   ├── controllers/         # Request handling and business logic
+│   ├── middlewares/         # Authentication and custom middleware
+│   ├── models/              # MongoDB/Mongoose schemas
+│   ├── routes/              # API route definitions
+│   ├── utils/               # Helper functions and utilities
+│   ├── .env                 # Backend environment variables
+│   ├── .gitignore
+│   ├── index.js             # Backend entry point
+│   ├── package.json
+│   └── package-lock.json
 │
-├── package.json
-├── package-lock.json
+├── frontend/
+│   ├── src/                 # React application source code
+│   ├── .env                 # Frontend environment variables
+│   ├── .gitignore
+│   ├── components.json      # UI component configuration
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── jsconfig.json
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── vercel.json          # Vercel deployment configuration
+│   └── vite.config.js       # Vite configuration
+│
 └── README.md
 ```
 
